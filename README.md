@@ -4,11 +4,11 @@ Final-year BS Computer Science student (SMIU, Karachi) and MERN Stack Developer,
 building full-stack web apps and AI-powered vision tools. Open to Junior Developer roles.
 
 ## 🛠 Tech Stack
-**Frontend:** React, JavaScript (ES6+), Tailwind CSS, Redux
-**Backend:** Node.js, Express, REST APIs, JWT Auth
-**Databases:** MongoDB, PostgreSQL
-**AI/ML:** Python, OpenCV, YOLO, Digital Image Processing
-**Tools:** Git, Postman, Cloudinary
+- **Frontend:** React, JavaScript (ES6+), Tailwind CSS, Redux
+- **Backend:** Node.js, Express, REST APIs, JWT Auth
+- **Databases:** MongoDB, PostgreSQL
+- **AI/ML:** Python, OpenCV, YOLO, Digital Image Processing
+- **Tools:** Git, Postman, Cloudinary
 
 ## 🚀 Featured Projects
 - **[Traffic Monitor](link)**: detects vehicles in images and video and flags possible accidents (Python, OpenCV, YOLO) · [Live demo](link)
