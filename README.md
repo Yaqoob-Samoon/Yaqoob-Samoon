@@ -1,20 +1,29 @@
 # Hi, I'm Yaqoob Samoon 👋
 
-Final-year BS Computer Science student (SMIU, Karachi) and MERN Stack Developer,
-building full-stack web apps and AI-powered vision tools. Open to Junior Developer roles.
+I'm a final-year Computer Science student at SMIU, Karachi, and a MERN stack developer. I build full-stack web apps and add machine learning where it's useful.
 
-## 🛠 Tech Stack
+**Now:** building SENTINEL-X, my final year project, a prototype that helps security teams make sense of cyber incidents.
+**Open to:** junior full-stack developer roles.
+
+## Featured projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[DreamHomes](https://github.com/Yaqoob-Samoon/dreamhomes-rental-platform)** | Rental platform with live chat, recommendations and a search assistant that understands Roman Urdu | React, FastAPI, PostgreSQL, scikit-learn |
+| **[Traffic Intelligence](https://github.com/Yaqoob-Samoon/traffic-monitor-v2)** | Counts vehicles and flags possible accidents in images, video and webcam feeds | YOLOv8, OpenCV, Flask, Express, React |
+| **[Farmers Marketplace API](https://github.com/Yaqoob-Samoon/farmers-marketplace-backend)** | Crop listings, offers and orders, with daily mandi rates scraped from amis.pk | Node.js, Express, PostgreSQL |
+| **[Hospital Management](https://github.com/Yaqoob-Samoon/hospital-management-system)** | Patient booking website and admin dashboard | MongoDB, Express, React, Node.js |
+| **[CodeSense AI](https://github.com/Yaqoob-Samoon/codesense-ai)** | Code reviewer that runs in the browser | JavaScript, Gemini API |
+| **[AuthApp](https://github.com/Yaqoob-Samoon/auth-app-mern)** | Role-based login · [live demo](https://auth-app-mern-green.vercel.app) | MERN, JWT |
+
+## Tech stack
+
 - **Frontend:** React, JavaScript (ES6+), Tailwind CSS, Redux
-- **Backend:** Node.js, Express, REST APIs, JWT Auth
-- **Databases:** MongoDB, PostgreSQL
-- **AI/ML:** Python, OpenCV, YOLO, Digital Image Processing
+- **Backend:** Node.js, Express, FastAPI, REST APIs, JWT
+- **Databases:** PostgreSQL, MongoDB
+- **AI/ML:** Python, YOLO, OpenCV, scikit-learn
 - **Tools:** Git, Postman, Cloudinary
 
-## 🚀 Featured Projects
-- **[Traffic Monitor](link)**: detects vehicles in images and video and flags possible accidents (Python, OpenCV, YOLO) · [Live demo](link)
-- **[Farmers Marketplace Backend](https://github.com/Yaqoob-Samoon/farmers-marketplace-backend)**: bilingual marketplace with real-time bidding and Mandi rate scraping (Node.js, PostgreSQL)
-- **[Hospital Management System](link)**: role-based dashboards for admins, doctors and patients (MERN)
-- **[Auth App (MERN)](https://github.com/Yaqoob-Samoon/auth-app-mern)**: JWT access/refresh tokens with protected routes
+## Contact
 
-## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/yaqoob-samoon-2a981a265/) · samoonyaqoob3@gmail.com · [ksjpk.org](https://ksjpk.org)
+[LinkedIn](https://www.linkedin.com/in/yaqoob-samoon-2a981a265/) · [samoonyaqoob3@gmail.com](mailto:samoonyaqoob3@gmail.com)
