@@ -9,10 +9,10 @@ I'm a final-year Computer Science student at SMIU, Karachi, and a MERN stack dev
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| **[ShifaCare](https://github.com/Yaqoob-Samoon/hospital-management-system)** | Hospital booking system: time slots that can't be double-booked, a doctor portal and a Karachi-inspired design | MongoDB, Express, React, Node.js |
 | **[DreamHomes](https://github.com/Yaqoob-Samoon/dreamhomes-rental-platform)** | Rental platform with live chat, recommendations and a search assistant that understands Roman Urdu | React, FastAPI, PostgreSQL, scikit-learn |
 | **[Traffic Intelligence](https://github.com/Yaqoob-Samoon/traffic-monitor-v2)** | Counts vehicles and flags possible accidents in images, video and webcam feeds | YOLOv8, OpenCV, Flask, Express, React |
 | **[Farmers Marketplace API](https://github.com/Yaqoob-Samoon/farmers-marketplace-backend)** | Crop listings, offers and orders, with daily mandi rates scraped from amis.pk | Node.js, Express, PostgreSQL |
-| **[Hospital Management](https://github.com/Yaqoob-Samoon/hospital-management-system)** | Patient booking website and admin dashboard | MongoDB, Express, React, Node.js |
 | **[CodeSense AI](https://github.com/Yaqoob-Samoon/codesense-ai)** | Code reviewer that runs in the browser | JavaScript, Gemini API |
 | **[AuthApp](https://github.com/Yaqoob-Samoon/auth-app-mern)** | Role-based login · [live demo](https://auth-app-mern-green.vercel.app) | MERN, JWT |
 
