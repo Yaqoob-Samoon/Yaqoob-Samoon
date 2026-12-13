@@ -15,8 +15,7 @@ I'm a final-year Computer Science student at SMIU, Karachi, and a MERN stack dev
 | **[Farmers Marketplace API](https://github.com/Yaqoob-Samoon/farmers-marketplace-backend)** | Crop listings, offers and orders, with daily mandi rates scraped from amis.pk | Node.js, Express, PostgreSQL |
 | **[CodeSense AI](https://github.com/Yaqoob-Samoon/codesense-ai)** | Code reviewer that runs in the browser | JavaScript, Gemini API |
 | **[AuthApp](https://github.com/Yaqoob-Samoon/auth-app-mern)** | Role-based login · [live demo](https://auth-app-mern-green.vercel.app) | MERN, JWT |
-
-Also: **[Yaqoob's Arcade](https://yaqoob-samoon.github.io/Javascript-Basic-Projects-/)**, my early JavaScript games and tools (snake, tic tac toe with a minimax computer, a PKR loan calculator and more), rebuilt in plain JavaScript with a Pakistani truck-art look. [Play it](https://yaqoob-samoon.github.io/Javascript-Basic-Projects-/) · [code](https://github.com/Yaqoob-Samoon/Javascript-Basic-Projects-)
+| **[Yaqoob's Arcade](https://github.com/Yaqoob-Samoon/Javascript-Basic-Projects-)** | My early JavaScript games and tools rebuilt with a Pakistani truck-art look: snake, tic tac toe with a minimax computer, a PKR loan calculator · [play it](https://yaqoob-samoon.github.io/Javascript-Basic-Projects-/) | HTML, CSS, JavaScript |
 
 ## Tech stack
 
