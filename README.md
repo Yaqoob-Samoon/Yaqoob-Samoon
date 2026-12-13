@@ -13,7 +13,7 @@ I'm a final-year Computer Science student at SMIU, Karachi, and a MERN stack dev
 | **[DreamHomes](https://github.com/Yaqoob-Samoon/dreamhomes-rental-platform)** | Rental platform with live chat, recommendations and a search assistant that understands Roman Urdu | React, FastAPI, PostgreSQL, scikit-learn |
 | **[Traffic Intelligence](https://github.com/Yaqoob-Samoon/traffic-monitor-v2)** | Counts vehicles and flags possible accidents in images, video and webcam feeds | YOLOv8, OpenCV, Flask, Express, React |
 | **[Farmers Marketplace API](https://github.com/Yaqoob-Samoon/farmers-marketplace-backend)** | Crop listings, offers and orders, with daily mandi rates scraped from amis.pk | Node.js, Express, PostgreSQL |
-| **[CodeSense AI](https://github.com/Yaqoob-Samoon/codesense-ai)** | Code reviewer that runs in the browser | JavaScript, Gemini API |
+| **[CodeSense AI](https://github.com/Yaqoob-Samoon/codesense-ai)** | Code reviewer that runs in the browser · [try it](https://yaqoob-samoon.github.io/codesense-ai/) | JavaScript, Gemini API |
 | **[AuthApp](https://github.com/Yaqoob-Samoon/auth-app-mern)** | Role-based login · [live demo](https://auth-app-mern-green.vercel.app) | MERN, JWT |
 | **[Yaqoob's Arcade](https://github.com/Yaqoob-Samoon/Javascript-Basic-Projects-)** | My early JavaScript games and tools rebuilt with a Pakistani truck-art look: snake, tic tac toe with a minimax computer, a PKR loan calculator · [play it](https://yaqoob-samoon.github.io/Javascript-Basic-Projects-/) | HTML, CSS, JavaScript |
 
