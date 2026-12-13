@@ -16,6 +16,8 @@ I'm a final-year Computer Science student at SMIU, Karachi, and a MERN stack dev
 | **[CodeSense AI](https://github.com/Yaqoob-Samoon/codesense-ai)** | Code reviewer that runs in the browser | JavaScript, Gemini API |
 | **[AuthApp](https://github.com/Yaqoob-Samoon/auth-app-mern)** | Role-based login · [live demo](https://auth-app-mern-green.vercel.app) | MERN, JWT |
 
+Also: **[Yaqoob's Arcade](https://yaqoob-samoon.github.io/Javascript-Basic-Projects-/)**, my early JavaScript games and tools (snake, tic tac toe with a minimax computer, a PKR loan calculator and more), rebuilt in plain JavaScript with a Pakistani truck-art look. [Play it](https://yaqoob-samoon.github.io/Javascript-Basic-Projects-/) · [code](https://github.com/Yaqoob-Samoon/Javascript-Basic-Projects-)
+
 ## Tech stack
 
 - **Frontend:** React, JavaScript (ES6+), Tailwind CSS, Redux
